@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="포레스트윙스">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="온라인 매출 스타터팩 — 포레스트윙스">
-<meta property="og:description" content="상세페이지는 글이 아니라 순서입니다. 상세페이지·썸네일·영상광고를 한 흐름으로 설계합니다.">
+<meta property="og:description" content="고객이 화면을 내려가며 만나는 순서부터 짭니다. 상세페이지·썸네일·영상광고를 한 흐름으로 설계합니다.">
 <meta property="og:image" content="assets/ref/img/ppodeuk-cut-pan.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b55f0'/%3E%3Cpath d='M7 20l6-9 3 5 3-3 6 7z' fill='white'/%3E%3C/svg%3E">
@@ -61,7 +61,7 @@ html { scroll-behavior: auto; }
 .sl-tag {
   display: inline-block; padding: 2px 8px;
   border: 1px solid var(--line); border-radius: 999px;
-  font-size: .8125rem; font-weight: 700; color: var(--muted); background: #fff;
+  font-size: .8125rem; font-weight: 700; color: var(--muted); background: var(--card);
 }
 @media (max-width: 900px) {
   .sl-hero { grid-template-columns: minmax(0, 1fr); gap: 18px; }
@@ -179,6 +179,21 @@ html { scroll-behavior: auto; }
   .sl-grid4 > * { flex-basis: clamp(168px, 52vw, 230px); }
   .sl-grid3:focus-visible, .sl-grid4:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 }
+
+/* ---------- 원테이크 톤(11-30): 우리 방식 칸은 라임 판, 번호는 검정 동그라미 ---------- */
+.sl-col { border: 0; border-radius: var(--r-card); background: var(--card); box-shadow: var(--shadow); }
+.section--soft .sl-col { background: var(--canvas); box-shadow: none; }
+.sl-col--ours, .section--soft .sl-col--ours { background: var(--lime); color: var(--on-lime); }
+.sl-col--ours .sl-colhead, .sl-col--ours .sl-steps b { color: var(--on-lime); }
+.sl-col--ours .sl-steps > li { border-top-color: rgba(14, 15, 18, .14); color: #2c311a; }
+.sl-col--ours .sl-steps em { color: #3f4719; }
+.sl-steps > li::before { background: var(--tile); color: var(--muted); }
+.sl-col--ours .sl-steps > li::before { background: #0e0f12; color: var(--lime); }
+.sl-note { border-radius: var(--r-in); }
+.sl-play { background: rgba(10, 11, 12, .78); font-weight: 600; }
+.sl-play:active { transform: scale(.97); }
+.sl-run b { color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+.sl-run > li { border-top-width: 1px; }
 </style>
 </head>
 <body class="sp">
@@ -210,7 +225,7 @@ html { scroll-behavior: auto; }
           <div class="sl-shotframe">
             <img src="assets/ref/img/nuam-cut-drop.jpg" alt="누암 배리어 세럼을 가까이 잡은 제품 컷" width="900" height="1195" decoding="async">
           </div>
-          <figcaption class="sl-note"><strong>누암 배리어 세럼</strong> — 상세페이지 첫 화면에 그대로 올라가는 컷. <span class="sl-tag">가상 브랜드 콘셉트</span></figcaption>
+          <figcaption class="sl-note"><strong>누암 배리어 세럼</strong>. 상세페이지 첫 화면에 그대로 올라가는 컷입니다. <span class="sl-tag">가상 브랜드 콘셉트</span></figcaption>
         </figure>
         <div>
           <p class="eyebrow">② 온라인 매출 스타터팩</p>
@@ -246,13 +261,13 @@ html { scroll-behavior: auto; }
 
   <figure class="bleed bleed--wide reveal">
     <img src="assets/ref/img/ppodeuk-cut-foam.jpg" alt="접시를 닦는 손과 거품을 가까이서 잡은 제품 사용 컷" width="1200" height="1604" loading="lazy" decoding="async">
-    <figcaption>제품이 실제로 쓰이는 장면 한 컷이 설명 세 문단을 대신합니다. 실제 고객사 작업물이 아닙니다. 포레스트윙스가 가상 브랜드를 설정해 직접 제작한 샘플입니다.</figcaption>
+    <figcaption>제품을 실제로 쓰는 장면은 설명 여러 문단보다 빨리 읽힙니다. 실제 고객사 작업물이 아닙니다. 포레스트윙스가 가상 브랜드를 설정해 직접 제작한 샘플입니다.</figcaption>
   </figure>
 
   <section class="section section--tall section--soft">
     <div class="wrap">
       <p class="eyebrow">상세페이지 · 화면 순서</p>
-      <h2 class="h2--peak reveal">상세페이지는 글이 아니라 순서입니다</h2>
+      <h2 class="h2--peak reveal">상세페이지는 화면 순서부터 짭니다</h2>
       <p class="lead maxw-60 reveal reveal-d1">길이를 늘린다고 팔리지 않습니다. 고객이 스크롤하면서 만나는 화면의 <strong>차례</strong>가 구매를 결정합니다. 왼쪽은 흔히 만나는 순서, 오른쪽은 저희가 짜는 순서입니다.</p>
 
       <div class="sl-orders reveal reveal-d2">
@@ -265,7 +280,7 @@ html { scroll-behavior: auto; }
             <li><b>사용 장면</b><em>여기까지 내려온 사람이 이미 적다</em></li>
             <li><b>구매 안내</b><em>결정할 이유는 아직 안 나왔다</em></li>
           </ol>
-          <p class="sl-drop">→ 이탈은 대개 두 번째 화면에서 납니다.</p>
+          <p class="sl-drop">이탈은 대개 두 번째 화면에서 납니다.</p>
         </div>
 
         <div class="sl-col sl-col--ours">
@@ -274,11 +289,11 @@ html { scroll-behavior: auto; }
           <ol class="sl-steps">
             <li><b>이게 뭘 해결해 주는가</b><em>첫 화면에서 한 문장과 한 컷으로 끝냅니다</em></li>
             <li><b>내 경우에도 되는가</b><em>고객이 실제로 던지는 질문을 그대로 씁니다</em></li>
-            <li><b>눈으로 확인시키기</b><em>전후 비교, 실물 크기 자, 격자 비교 — 상품마다 다릅니다</em></li>
+            <li><b>눈으로 확인시키기</b><em>전후 비교, 실물 크기 자, 격자 비교 중 상품에 맞는 방법을 씁니다</em></li>
             <li><b>남은 걱정 지우기</b><em>성분·사양·배송·교환을 이 자리에서 정리합니다</em></li>
             <li><b>지금 사도 되는 이유</b><em>마지막 화면에서만 구매를 말합니다</em></li>
           </ol>
-          <p class="sl-drop">→ 같은 상품, 같은 사진, 순서만 바꾼 결과입니다.</p>
+          <p class="sl-drop">상품과 사진은 그대로 두고 순서만 바꿨습니다.</p>
         </div>
       </div>
 
@@ -286,11 +301,11 @@ html { scroll-behavior: auto; }
 
     <figure class="bleed bleed--cine sl-inband reveal">
       <img src="assets/ref/img/ppodeuk-cut-pan.jpg" alt="기름때가 남은 팬을 닦아 내는 장면을 넓게 잡은 컷" width="1200" height="1604" loading="lazy" decoding="async">
-      <figcaption>세 번째 화면 — 말로 “잘 지워집니다”라고 쓰는 자리가 아니라, 지워지는 장면을 보여주는 자리입니다.</figcaption>
+      <figcaption>세 번째 화면에는 “잘 지워집니다”라는 문장 대신 기름때가 지워지는 장면을 넣습니다.</figcaption>
     </figure>
 
     <div class="wrap">
-      <p class="sl-note mb-0">순서는 상품마다 다시 짭니다. 위 다섯 줄은 저희가 상담에서 먼저 확인하는 항목이지, 모든 상품에 그대로 붙이는 틀이 아닙니다.</p>
+      <p class="sl-note mb-0">순서는 상품마다 다시 짭니다. 위 다섯 줄은 상담에서 먼저 확인하는 항목이고, 상품에 따라 빼거나 바꿉니다.</p>
     </div>
   </section>
 
@@ -339,7 +354,7 @@ html { scroll-behavior: auto; }
   <section class="section section--tight section--soft">
     <div class="wrap">
       <p class="eyebrow">제품 컷 · 썸네일</p>
-      <h2 class="reveal">화면을 채우는 건 문장이 아니라 컷입니다</h2>
+      <h2 class="reveal">상세페이지에 들어갈 제품 컷도 직접 만듭니다</h2>
       <p class="lead maxw-60 reveal reveal-d1">상세페이지의 절반은 사진입니다. 스튜디오를 빌리지 않고 상품에 맞는 장면을 직접 만들어 씁니다. 옆으로 밀어서 보세요.</p>
 
       <div class="sl-rail mt-32" tabindex="0" role="group" aria-label="제품 컷 4장">
@@ -355,21 +370,21 @@ html { scroll-behavior: auto; }
       <div class="grid grid--3 sl-grid3 mt-24" tabindex="0" role="group" aria-label="썸네일 3장">
         <div class="card reveal">
           <div class="media media--16x9">
-            <img src="assets/ref/img/nuam-hero.jpg" alt="누암 썸네일 컷 — 선반 위에 놓인 토너·세럼·크림" width="1200" height="671" loading="lazy" decoding="async">
+            <img src="assets/ref/img/nuam-hero.jpg" alt="누암 썸네일 컷: 선반 위에 놓인 토너·세럼·크림" width="1200" height="671" loading="lazy" decoding="async">
           </div>
-          <p class="sl-note mb-0">누암 NUAM · 스킨케어 — 제품 하나만 남기고 지면을 비웠습니다.</p>
+          <p class="sl-note mb-0">누암 NUAM · 스킨케어. 제품 하나만 남기고 지면을 비웠습니다.</p>
         </div>
         <div class="card reveal reveal-d1">
           <div class="media media--16x9">
-            <img src="assets/ref/img/odok-hero.jpg" alt="오독 간식 썸네일 컷 — 도마 위 큐브 간식과 크라프트 파우치" width="1600" height="904" loading="lazy" decoding="async">
+            <img src="assets/ref/img/odok-hero.jpg" alt="오독 간식 썸네일 컷: 도마 위 큐브 간식과 크라프트 파우치" width="1600" height="904" loading="lazy" decoding="async">
           </div>
-          <p class="sl-note mb-0">오독 · 반려동물 간식 — 원물과 완제품을 한 프레임에 같이 둡니다.</p>
+          <p class="sl-note mb-0">오독 · 반려동물 간식. 원물과 완제품을 한 프레임에 같이 둡니다.</p>
         </div>
         <div class="card reveal reveal-d2">
           <div class="media media--16x9">
-            <img src="assets/ref/img/ppodeuk-hero.jpg" alt="뽀득 주방세제 썸네일 컷 — 싱크대 위의 보틀" width="1600" height="904" loading="lazy" decoding="async">
+            <img src="assets/ref/img/ppodeuk-hero.jpg" alt="뽀득 주방세제 썸네일 컷: 싱크대 위의 보틀" width="1600" height="904" loading="lazy" decoding="async">
           </div>
-          <p class="sl-note mb-0">뽀득 · 생활용품 — 쓰는 자리에 그대로 놓아 용도를 설명합니다.</p>
+          <p class="sl-note mb-0">뽀득 · 생활용품. 쓰는 자리에 그대로 놓아 용도를 설명합니다.</p>
         </div>
       </div>
 
@@ -388,25 +403,25 @@ html { scroll-behavior: auto; }
           <div class="media media--9x16 sl-vid">
             <video data-src="assets/ref/video/live-nuam-serum.mp4" poster="assets/ref/video/live-nuam-serum.jpg" preload="none" playsinline width="540" height="960" aria-label="누암 배리어 세럼 실사 광고 10초"></video>
           </div>
-          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>누암 배리어 세럼 — “저녁 세 단계를 한 겹으로 줄였습니다”</p>
+          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>누암 배리어 세럼: “저녁 세 단계를 한 겹으로 줄였습니다”</p>
         </div>
         <div class="reveal reveal-d1">
           <div class="media media--9x16 sl-vid">
             <video data-src="assets/ref/video/live-nuam-cream.mp4" poster="assets/ref/video/live-nuam-cream.jpg" preload="none" playsinline width="540" height="960" aria-label="누암 배리어 크림 실사 광고 10초"></video>
           </div>
-          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>누암 배리어 크림 — “마지막 한 겹으로 수분이 날아가는 속도를 늦춥니다”</p>
+          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>누암 배리어 크림: “마지막 한 겹으로 수분이 날아가는 속도를 늦춥니다”</p>
         </div>
         <div class="reveal reveal-d2">
           <div class="media media--9x16 sl-vid">
             <video data-src="assets/ref/video/live-ppodeuk-soap.mp4" poster="assets/ref/video/live-ppodeuk-soap.jpg" preload="none" playsinline width="540" height="960" aria-label="뽀득 주방세제 실사 광고 10초"></video>
           </div>
-          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>뽀득 주방세제 — “기름때는 바로, 헹굼은 두 번”</p>
+          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>뽀득 주방세제: “기름때는 바로, 헹굼은 두 번”</p>
         </div>
         <div class="reveal reveal-d3">
           <div class="media media--9x16 sl-vid">
             <video data-src="assets/ref/video/live-odok-treat.mp4" poster="assets/ref/video/live-odok-treat.jpg" preload="none" playsinline width="540" height="960" aria-label="오독 닭가슴살 큐브 실사 광고 10초"></video>
           </div>
-          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>오독 닭가슴살 큐브 — “원료는 세 가지, 그게 전부입니다”</p>
+          <p class="sl-note mt-24 mb-0">실사 광고 · 10초<br>오독 닭가슴살 큐브: “원료는 세 가지, 그게 전부입니다”</p>
         </div>
       </div>
 
@@ -435,13 +450,13 @@ html { scroll-behavior: auto; }
 
   <figure class="bleed bleed--cine">
     <img src="assets/ref/img/odok-hero.jpg" alt="도마 위에 놓인 큐브 간식과 크라프트 파우치를 넓게 잡은 장면" width="1600" height="904" loading="lazy" decoding="async">
-    <figcaption>화면 하나가 바뀌면 그다음 화면이 전부 바뀝니다. 첫 순서부터 다시 잡아 드립니다.</figcaption>
+    <figcaption>첫 화면을 바꾸면 그 뒤에 올 화면도 다시 정해야 해서, 순서는 첫 화면부터 잡습니다.</figcaption>
   </figure>
 
   <section class="section section--tight">
     <div class="wrap">
       <h2>지금 상세페이지, 순서부터 다시 짜 보시겠습니까</h2>
-      <p class="lead maxw-60 mb-0">자료를 받은 날부터 3일 안에 첫 초안, 수정은 2회까지 포함입니다. 의뢰 전이라도 지금 상세페이지를 보고 개선점 5가지를 정리해 보내드립니다 — 한 건씩 사람이 직접 살펴보고 쓰기 때문에 매달 3건까지입니다.</p>
+      <p class="lead maxw-60 mb-0">자료를 받은 날부터 3일 안에 첫 초안, 수정은 2회까지 포함입니다. 의뢰 전이라도 지금 상세페이지를 보고 개선점 5가지를 정리해 보내드립니다. 한 건씩 사람이 직접 살펴보고 쓰기 때문에 매달 3건까지입니다.</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="contact.html">내 상품 매출 상담하기</a>
         <a class="btn btn--ghost" href="index.html#report">무료 진단 리포트 먼저 받기</a>

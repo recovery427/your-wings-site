@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>레퍼런스 — 포레스트윙스가 만드는 것들</title>
-<meta name="description" content="영상 광고, 사물 애니메이션, 로고, 카드뉴스, 상세페이지, 홈페이지. 포레스트윙스가 직접 만든 결과물을 스크린샷이 아니라 실제로 돌아가는 페이지로 보여드립니다.">
+<title>레퍼런스 · 포레스트윙스가 만드는 것들</title>
+<meta name="description" content="영상 광고, 사물 애니메이션, 로고, 카드뉴스, 상세페이지, 홈페이지. 포레스트윙스가 직접 만든 결과물을 실제로 작동하는 페이지 그대로 보여드립니다.">
 
 <link rel="canonical" href="reference.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="포레스트윙스">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="레퍼런스 — 포레스트윙스가 만드는 것들">
-<meta property="og:description" content="스크린샷이 아닙니다. 홈페이지와 상세페이지가 이 화면 안에서 실제로 돌아갑니다. 로고·카드뉴스·광고 영상까지 한자리에서 보세요.">
+<meta property="og:title" content="레퍼런스 · 포레스트윙스가 만드는 것들">
+<meta property="og:description" content="홈페이지와 상세페이지를 이 화면 안에서 실제로 눌러 볼 수 있습니다. 로고·카드뉴스·광고 영상도 함께 모았습니다.">
 <meta property="og:image" content="assets/video/showreel-poster.jpg">
 <meta property="og:image:alt" content="포레스트윙스 제작 영상 모음 쇼릴 첫 장면">
 <meta property="og:url" content="reference.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="레퍼런스 — 포레스트윙스가 만드는 것들">
+<meta name="twitter:title" content="레퍼런스 · 포레스트윙스가 만드는 것들">
 <meta name="twitter:description" content="스크린샷이 아닙니다. 실제 페이지가 이 화면 안에서 그대로 돌아갑니다.">
 <meta name="twitter:image" content="assets/video/showreel-poster.jpg">
 <meta name="theme-color" content="#0e1116">
@@ -303,6 +303,35 @@
 @media (prefers-reduced-motion: reduce) {
   .ref-page .ref-block.is-swap { animation: none; }
 }
+
+/* ---------- 10. 원테이크 톤(11-30) ----------
+   흰 구역(c)·검은 구역(d)을 판 안의 둥근 판으로 띄우고, 파란 포인트를 라임으로 바꾼다. */
+.ref-page .ref-block--c,
+.ref-page .ref-block--d { border-radius: var(--r-panel); margin: var(--frame); border-top: 0; }
+.ref-page .ref-block--c { background: var(--card); }
+.ref-page .ref-block--c + .ref-block,
+.ref-page .ref-block--d + .ref-block { border-top: 0; }
+.ref-page .ref-block--d { background: var(--dark); padding-bottom: clamp(36px, 5vw, 64px); }
+.ref-page .ref-block--d .ref-note { color: #b9bdc2; }
+.ref-page .ref-block--d .cardslide { background: var(--dark-2); border: 0; }
+.ref-page .ref-block--d .refcard-title { color: #e6e8e3; }
+.ref-page .ref-block--d .ref-legal { color: #a3a8ae; }
+.ref-page .ref-hero-copy .eyebrow { color: #d9dcd6; }
+.ref-page .ref-hero-copy .ref-lede { color: #eceee9; }
+.ref-page .ref-herofact { color: #c9cdd2; }
+.ref-page .refcard-cover > span { background: var(--lime); color: var(--on-lime); font-weight: 600; }
+.ref-page .refcard-sound { background: rgba(10, 11, 12, .78); }
+.ref-page .refcard-sound:active { transform: scale(.94); }
+.ref-page .refcard-sound.is-on { background: var(--lime); color: var(--on-lime); }
+.ref-page .refcard-media--frame { border: 0; box-shadow: inset 0 0 0 1px var(--line); }
+.ref-page .refcard-media--frame::after { border-radius: var(--r-in); }
+.ref-page .ref-leadframe::after { border-radius: 0; }
+.ref-page .ref-block--d .refcard-media--frame { box-shadow: none; }
+.ref-page .refcard-self { border-radius: var(--r-in); background: var(--dark-2); }
+.ref-page .refcard-self:hover { background: #2e3035; }
+.ref-page .refcard-self span { color: #c9cdd2; }
+.ref-page .refcard-self em { color: var(--lime); font-weight: 600; }
+.ref-page .ref-tab:hover, .ref-page .ref-tab.is-on:hover { transform: none; }
 </style>
 <noscript><style>.reveal{opacity:1 !important;transform:none !important}.stickycta{display:none !important}</style></noscript>
 </head>
@@ -346,7 +375,7 @@
             실제 의뢰도 같은 방식으로 진행합니다.
           </p>
           <p class="ref-herofact">
-            아래 미리보기는 스크린샷이 아닙니다. <strong>실제 페이지가 이 화면 안에서 그대로 돌아갑니다.</strong>
+            아래 미리보기에서는 <strong>실제 페이지가 이 화면 안에서 그대로 돌아갑니다.</strong>
             가상 브랜드 작업물이며 실제 고객사 작업물이 아닙니다.
           </p>
         </div>
@@ -369,11 +398,11 @@
   <section class="ref-block ref-block--a" data-cat="web" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
     <div class="wrap">
       <h2 class="ref-h2 reveal">홈페이지</h2>
-      <p class="ref-note reveal reveal-d1">아래 미리보기는 스크린샷이 아니라 실제 페이지를 그대로 축소한 것입니다. 눌러서 바로 열어 보실 수 있습니다.</p>
+      <p class="ref-note reveal reveal-d1">아래 미리보기는 실제 페이지를 그대로 축소해 띄운 것이고, 누르면 바로 열립니다.</p>
     </div>
 
     <figure class="bleed bleed--cine refcard-media--frame ref-leadframe reveal">
-      <figcaption>누암 NUAM 홈페이지 — 1440px 원본 그대로. 축소한 그림이 아니라 이 자리에서 실제로 돌아가고 있는 페이지입니다.</figcaption>
+      <figcaption>누암 NUAM 홈페이지를 1440px 원본 그대로 이 자리에 띄웠습니다. 화면 속 페이지가 실제로 돌아갑니다.</figcaption>
       <iframe data-src="assets/ref/sites/nuam-home.html" title="누암 NUAM 홈페이지 실물 크기 미리보기" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
       <a class="refcard-cover" href="assets/ref/sites/nuam-home.html" target="_blank" rel="noopener" aria-label="누암 NUAM 홈페이지 새 창으로 열기"><span>페이지 열기</span></a>
     </figure>
@@ -386,7 +415,7 @@
             <a class="refcard-cover" href="assets/ref/sites/odok-home.html" target="_blank" rel="noopener" aria-label="오독 홈페이지 새 창으로 열기"><span>페이지 열기</span></a>
           </div>
           <p class="refcard-cat">브랜드 홈페이지 · 반려동물 간식</p>
-          <p class="refcard-title">오독 — 벤토 그리드, 원료 이력 공개</p>
+          <p class="refcard-title">오독 · 벤토 그리드, 원료 이력 공개</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -395,17 +424,17 @@
             <a class="refcard-cover" href="assets/ref/sites/ppodeuk-home.html" target="_blank" rel="noopener" aria-label="뽀득 홈페이지 새 창으로 열기"><span>페이지 열기</span></a>
           </div>
           <p class="refcard-cat">브랜드 홈페이지 · 생활용품</p>
-          <p class="refcard-title">뽀득 — 스위스 그리드, 전 성분 공개</p>
+          <p class="refcard-title">뽀득 · 스위스 그리드, 전 성분 공개</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
           <a class="refcard-self" href="index.html">
             <b>지금 보고 계신 이 사이트</b>
-            <span>7페이지 전부 기획·카피·디자인·개발을 외주 없이 직접 했습니다. 이 칸에만 미리보기가 없는 이유는 하나입니다 — 이미 보고 계시니까요.</span>
+            <span>7페이지 전부 기획·카피·디자인·개발을 외주 없이 직접 했습니다. 지금 보고 계신 페이지라 이 칸에는 미리보기를 넣지 않았습니다.</span>
             <em>메인 페이지로 가기 ↗</em>
           </a>
           <p class="refcard-cat">자사 홈페이지 · 7페이지</p>
-          <p class="refcard-title">포레스트윙스 — 기획부터 배포까지 자체 제작</p>
+          <p class="refcard-title">포레스트윙스 · 기획부터 배포까지 자체 제작</p>
         </article>
       </div>
     </div>
@@ -422,7 +451,7 @@
             <a class="refcard-cover" href="assets/ref/sites/nuam-detail.html" target="_blank" rel="noopener" aria-label="누암 배리어 세럼 상세페이지 새 창으로 열기"><span>페이지 열기</span></a>
           </div>
           <p class="refcard-cat">상세페이지 · 스킨케어 세럼</p>
-          <p class="refcard-title">누암 배리어 세럼 — 전후 비교, 레이어 슬라이더</p>
+          <p class="refcard-title">누암 배리어 세럼 · 전후 비교, 레이어 슬라이더</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -431,7 +460,7 @@
             <a class="refcard-cover" href="assets/ref/sites/odok-detail.html" target="_blank" rel="noopener" aria-label="오독 닭가슴살 큐브 상세페이지 새 창으로 열기"><span>페이지 열기</span></a>
           </div>
           <p class="refcard-cat">상세페이지 · 반려동물 간식</p>
-          <p class="refcard-title">오독 닭가슴살 큐브 — 실물 크기 자, 질문 카드</p>
+          <p class="refcard-title">오독 닭가슴살 큐브 · 실물 크기 자, 질문 카드</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -440,48 +469,48 @@
             <a class="refcard-cover" href="assets/ref/sites/ppodeuk-detail.html" target="_blank" rel="noopener" aria-label="뽀득 주방세제 상세페이지 새 창으로 열기"><span>페이지 열기</span></a>
           </div>
           <p class="refcard-cat">상세페이지 · 주방세제</p>
-          <p class="refcard-title">뽀득 주방세제 — 3단계 퍼널, 기름때 격자</p>
+          <p class="refcard-title">뽀득 주방세제 · 3단계 퍼널, 기름때 격자</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
       </div>
     </div>
 
     <figure class="bleed bleed--wide reveal">
-      <img class="ref-band-up" src="assets/ref/img/nuam-hero.jpg" alt="누암 상세페이지 첫 화면에 쓴 제품 컷 — 토너·세럼·크림 세 가지" width="1200" height="671" loading="lazy" decoding="async">
-      <figcaption>누암 배리어 세럼 상세페이지 첫 화면에 쓴 컷입니다. 모델 섭외도 촬영 스튜디오도 쓰지 않았습니다.</figcaption>
+      <img class="ref-band-up" src="assets/ref/img/nuam-hero.jpg" alt="누암 상세페이지 첫 화면에 쓴 제품 컷. 토너·세럼·크림 세 가지" width="1200" height="671" loading="lazy" decoding="async">
+      <figcaption>누암 배리어 세럼 상세페이지 첫 화면에 쓴 컷입니다. 모델 섭외나 스튜디오 촬영 없이 만들었습니다.</figcaption>
     </figure>
   </section>
 
   <section class="ref-block ref-block--c" data-cat="design" id="panel-design" role="tabpanel" aria-labelledby="tab-design">
     <div class="wrap">
       <h2 class="ref-h2 reveal">디자인</h2>
-      <p class="ref-note reveal reveal-d1">로고는 그림 한 장이 아니라 규칙입니다. 마크·워드마크·서브라인·팔레트를 한 판에 같이 정해서 어디에 놓여도 같은 인상이 나오게 만듭니다.</p>
+      <p class="ref-note reveal reveal-d1">로고마다 마크·워드마크·서브라인·팔레트를 한 판에 같이 정해서, 어디에 놓여도 같은 인상이 나오게 만듭니다.</p>
       <div class="refgrid refgrid--s">
         <article class="refcard reveal">
-          <div class="refcard-media"><img src="assets/ref/logo/logo-nuam.jpg" alt="누암 NUAM — 스킨케어 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
+          <div class="refcard-media"><img src="assets/ref/logo/logo-nuam.jpg" alt="누암 NUAM 스킨케어 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
           <p class="refcard-cat">로고 · 브랜드 시스템</p>
-          <p class="refcard-title">누암 NUAM — 스킨케어</p>
+          <p class="refcard-title">누암 NUAM · 스킨케어</p>
           <p class="refcard-note">물방울과 원이 겹치는 단선 마크. 무채색 4색 팔레트에 얇은 자간으로 벌린 워드마크.</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
-          <div class="refcard-media"><img src="assets/ref/logo/logo-odok.jpg" alt="오독 — 반려동물 수제간식 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
+          <div class="refcard-media"><img src="assets/ref/logo/logo-odok.jpg" alt="오독 반려동물 수제간식 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
           <p class="refcard-cat">로고 · 브랜드 시스템</p>
-          <p class="refcard-title">오독 — 반려동물 수제간식</p>
+          <p class="refcard-title">오독 · 반려동물 수제간식</p>
           <p class="refcard-note">꼬리가 하트로 감기는 한 줄 강아지 마크. 한글을 주 워드마크로 두고 영문은 서브라인.</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
-          <div class="refcard-media"><img src="assets/ref/logo/logo-ppodeuk.jpg" alt="뽀득 — 생활용품 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
+          <div class="refcard-media"><img src="assets/ref/logo/logo-ppodeuk.jpg" alt="뽀득 생활용품 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
           <p class="refcard-cat">로고 · 브랜드 시스템</p>
-          <p class="refcard-title">뽀득 — 생활용품</p>
+          <p class="refcard-title">뽀득 · 생활용품</p>
           <p class="refcard-note">둥근 사각 안에 물방울. 주방·세탁·유아까지 한 라인으로 묶이는 구조.</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
-          <div class="refcard-media"><img src="assets/ref/logo/logo-mintab.jpg" alt="민탭 MINTAB — 고체치약 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
+          <div class="refcard-media"><img src="assets/ref/logo/logo-mintab.jpg" alt="민탭 MINTAB 고체치약 로고 시안" loading="lazy" decoding="async" width="800" height="800"></div>
           <p class="refcard-cat">로고 · 브랜드 시스템</p>
-          <p class="refcard-title">민탭 MINTAB — 고체치약</p>
+          <p class="refcard-title">민탭 MINTAB · 고체치약</p>
           <p class="refcard-note">알약 원에 잎 노치를 파낸 단일 도형. 딥 티일 한 색으로 정리.</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
@@ -497,27 +526,27 @@
   <section class="ref-block ref-block--d" data-cat="card" id="panel-card" role="tabpanel" aria-labelledby="tab-card">
     <div class="wrap">
       <h2 class="ref-h2 reveal">카드뉴스</h2>
-      <p class="ref-note reveal reveal-d1">인스타그램 캐러셀 규격(1080×1350)입니다. 옆으로 밀어서 보세요. 글자가 들어가는 작업은 AI 이미지 생성으로 만들지 않고 직접 조판합니다 — 그래야 한글이 깨지지 않고, 수치나 문구를 나중에 고칠 수 있습니다.</p>
+      <p class="ref-note reveal reveal-d1">인스타그램 캐러셀 규격(1080×1350)입니다. 옆으로 밀어서 보세요. 글자가 들어가는 작업은 AI 이미지 생성으로 만들지 않고 직접 조판합니다. 그래야 한글이 깨지지 않고, 수치나 문구를 나중에 고칠 수 있습니다.</p>
 
-      <h3 class="ref-h3 reveal">오독 — 간식 뒷면 읽는 법</h3>
+      <h3 class="ref-h3 reveal">오독 ‘간식 뒷면 읽는 법’</h3>
       <p class="ref-note reveal">원료 이력과 급여량을 정보형으로 정리했습니다. 크림 지면에 사진을 위, 글을 아래로 받쳤습니다.</p>
-      <div class="cardstrip reveal" tabindex="0" role="group" aria-label="오독 — 간식 뒷면 읽는 법 카드뉴스 6장">
-          <figure class="cardslide"><img src="assets/ref/cards/odok-01.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 1번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/odok-02.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 2번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/odok-03.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 3번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/odok-04.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 4번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/odok-05.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 5번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/odok-06.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 — 간식 뒷면 읽는 법 카드뉴스 6번째 장"></figure>
+      <div class="cardstrip reveal" tabindex="0" role="group" aria-label="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 6장">
+          <figure class="cardslide"><img src="assets/ref/cards/odok-01.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 1번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/odok-02.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 2번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/odok-03.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 3번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/odok-04.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 4번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/odok-05.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 5번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/odok-06.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="오독 ‘간식 뒷면 읽는 법’ 카드뉴스 6번째 장"></figure>
       </div>
 
-      <h3 class="ref-h3 reveal">뽀득 — 설거지 순서 바꾸기</h3>
+      <h3 class="ref-h3 reveal">뽀득 ‘설거지 순서 바꾸기’</h3>
       <p class="ref-note reveal">문제·방법·결과 3단계로 끊었습니다. 짙은 틸 지면에 큰 숫자를 왼쪽에 세운 스위스 그리드입니다.</p>
-      <div class="cardstrip reveal" tabindex="0" role="group" aria-label="뽀득 — 설거지 순서 바꾸기 카드뉴스 5장">
-          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-01.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 — 설거지 순서 바꾸기 카드뉴스 1번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-02.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 — 설거지 순서 바꾸기 카드뉴스 2번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-03.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 — 설거지 순서 바꾸기 카드뉴스 3번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-04.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 — 설거지 순서 바꾸기 카드뉴스 4번째 장"></figure>
-          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-05.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 — 설거지 순서 바꾸기 카드뉴스 5번째 장"></figure>
+      <div class="cardstrip reveal" tabindex="0" role="group" aria-label="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 5장">
+          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-01.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 1번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-02.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 2번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-03.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 3번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-04.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 4번째 장"></figure>
+          <figure class="cardslide"><img src="assets/ref/cards/ppodeuk-05.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="뽀득 ‘설거지 순서 바꾸기’ 카드뉴스 5번째 장"></figure>
       </div>
     </div>
 
@@ -542,7 +571,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">음료 광고 · 30초</p>
-          <p class="refcard-title">TOK 톡톡 — 사과맛 탄산 에너지드링크</p>
+          <p class="refcard-title">TOK 톡톡 · 사과맛 탄산 에너지드링크</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -552,7 +581,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">자사 브랜드 필름 · 33초</p>
-          <p class="refcard-title">포레스트윙스 — 먹으로 그린 로고</p>
+          <p class="refcard-title">포레스트윙스 · 먹으로 그린 로고</p>
         </article>
         <article class="refcard reveal reveal-d2">
           <div class="refcard-media">
@@ -561,7 +590,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">고깃집 광고 · 34초</p>
-          <p class="refcard-title">한점 — 한돈 숯불구이 전문점</p>
+          <p class="refcard-title">한점 · 한돈 숯불구이 전문점</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -591,7 +620,7 @@
       </div>
 
       <h3 class="ref-h3 reveal">패션 룩북</h3>
-      <p class="ref-note reveal">한 편에 착장 서너 벌이 이어집니다. 업종이 달라지면 조명과 장소가 통째로 바뀌어야 하므로, 아래 여덟 편은 일부러 서로 겹치지 않게 골랐습니다. 촬영도 모델 섭외도 하지 않았습니다.</p>
+      <p class="ref-note reveal">한 편에 착장 서너 벌이 이어집니다. 업종이 달라지면 조명과 장소가 통째로 바뀌어야 하므로, 아래 여덟 편은 일부러 서로 겹치지 않게 골랐고 촬영이나 모델 섭외 없이 만들었습니다.</p>
       <div class="refgrid refgrid--v refgrid--v4">
         <article class="refcard reveal">
           <div class="refcard-media">
@@ -600,7 +629,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">데일리 · 15초</p>
-          <p class="refcard-title">카페 거리 — 봄 원피스에서 데님까지</p>
+          <p class="refcard-title">카페 거리, 봄 원피스에서 데님까지</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -610,7 +639,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">오피스 · 15초</p>
-          <p class="refcard-title">사무 공간 — 슬랙스·실크 스커트·레더 재킷</p>
+          <p class="refcard-title">사무 공간, 슬랙스·실크 스커트·레더 재킷</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -620,7 +649,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">웨딩 · 15초</p>
-          <p class="refcard-title">정원 웨딩 — 베일부터 드레스 네 벌</p>
+          <p class="refcard-title">정원 웨딩, 베일부터 드레스 네 벌</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -630,7 +659,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">한복 · 15초</p>
-          <p class="refcard-title">한옥 — 전통 한복과 가야금</p>
+          <p class="refcard-title">한옥, 전통 한복과 가야금</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal">
@@ -640,7 +669,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">애슬레저 · 15초</p>
-          <p class="refcard-title">헬스장 — 운동복에서 라커룸 착장까지</p>
+          <p class="refcard-title">헬스장, 운동복에서 라커룸 착장까지</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -650,7 +679,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">클럽 · 15초</p>
-          <p class="refcard-title">네온과 레이저 — 미니드레스에서 레더까지</p>
+          <p class="refcard-title">네온과 레이저, 미니드레스에서 레더까지</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -660,7 +689,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">이브닝 · 15초</p>
-          <p class="refcard-title">파리 루프탑 — 해질녘에서 야경까지</p>
+          <p class="refcard-title">파리 루프탑, 해질녘에서 야경까지</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -670,7 +699,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">리조트 · 15초</p>
-          <p class="refcard-title">해변 — 수영복과 비치 커버업</p>
+          <p class="refcard-title">해변, 수영복과 비치 커버업</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
       </div>
@@ -679,7 +708,7 @@
       <p class="ref-note reveal">앞의 기본 3종을 만든 같은 브랜드에서 <strong>신제품 하나가 나왔을 때</strong>를 가정했습니다. 누암 틴티드 립오일 한 품목으로, 크리에이터가 직접 찍어 올린 것처럼 보이는 광고를 라이브 톤, 친구에게 말하는 톤, 발색 클로즈업, 제품컷까지 결을 바꿔가며 만듭니다. 모델 섭외도 촬영도 하지 않았습니다.</p>
       <div class="refgrid refgrid--v refgrid--v2 mb-24">
         <article class="refcard reveal">
-          <div class="refcard-media"><img src="assets/ref/img/nuam-lip-product.jpg" alt="누암 틴티드 립오일 제품 컷 — 햇살 든 선반 위에 동백 잎과 함께 놓인 핑크 글라스 튜브" loading="lazy" decoding="async" width="810" height="1440"></div>
+          <div class="refcard-media"><img src="assets/ref/img/nuam-lip-product.jpg" alt="누암 틴티드 립오일 제품 컷. 햇살 든 선반 위에 동백 잎과 함께 놓인 핑크 글라스 튜브" loading="lazy" decoding="async" width="810" height="1440"></div>
           <p class="refcard-cat">제품컷</p>
           <p class="refcard-title">누암 틴티드 립오일 · No.01 Petal Pink</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
@@ -699,7 +728,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">UGC · 15초</p>
-          <p class="refcard-title">라이브 방송 톤 — “이게 문의가 진짜 많았던 립인데요”</p>
+          <p class="refcard-title">라이브 방송 톤 “이게 문의가 진짜 많았던 립인데요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -709,7 +738,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">UGC · 15초</p>
-          <p class="refcard-title">친구에게 말하듯 — 거울 없이 바르는 장면 그대로</p>
+          <p class="refcard-title">친구에게 말하듯, 거울 없이 바르는 장면 그대로</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -719,7 +748,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">UGC · 15초</p>
-          <p class="refcard-title">발색 클로즈업 — 맨입술에서 바르기까지 한 컷</p>
+          <p class="refcard-title">발색 클로즈업, 맨입술에서 바르기까지 한 컷</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -729,7 +758,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">제품컷 · 15초</p>
-          <p class="refcard-title">햇빛과 그림자만으로 — 누암 틴티드 립오일</p>
+          <p class="refcard-title">햇빛과 그림자만으로 찍은 누암 틴티드 립오일</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d4">
@@ -739,7 +768,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">히어로컷 · 5초</p>
-          <p class="refcard-title">모델 한 컷 — 제품을 쥔 손까지 같은 톤으로</p>
+          <p class="refcard-title">모델 한 컷, 제품을 쥔 손까지 같은 톤으로</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
       </div>
@@ -754,7 +783,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">실사 광고 · 10초</p>
-          <p class="refcard-title">누암 배리어 세럼 — “3개 바르던 걸 하나로 줄였어요”</p>
+          <p class="refcard-title">누암 배리어 세럼 “3개 바르던 걸 하나로 줄였어요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -764,7 +793,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">실사 광고 · 10초</p>
-          <p class="refcard-title">누암 배리어 크림 — “마지막 한 겹으로 수분이 날아가는 속도를 늦춥니다”</p>
+          <p class="refcard-title">누암 배리어 크림 “마지막 한 겹으로 수분이 날아가는 속도를 늦춥니다”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -774,7 +803,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">실사 광고 · 10초</p>
-          <p class="refcard-title">뽀득 주방세제 — “가볍게 헹궈도, 뽀득 소리가 나요”</p>
+          <p class="refcard-title">뽀득 주방세제 “가볍게 헹궈도, 뽀득 소리가 나요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -784,7 +813,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">실사 광고 · 10초</p>
-          <p class="refcard-title">오독 닭가슴살 큐브 — “원료는 세 가지, 그게 전부입니다”</p>
+          <p class="refcard-title">오독 닭가슴살 큐브 “원료는 세 가지, 그게 전부입니다”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
       </div>
@@ -799,7 +828,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">사물 애니메이션 · 10초</p>
-          <p class="refcard-title">주방세제 — “한 번만 눌러도 기름때가 바로 지워집니다”</p>
+          <p class="refcard-title">주방세제 “한 번만 눌러도 기름때가 바로 지워집니다”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -809,7 +838,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">사물 애니메이션 · 10초</p>
-          <p class="refcard-title">선크림 — “백탁 없이 그대로 스며듭니다”</p>
+          <p class="refcard-title">선크림 “백탁 없이 그대로 스며듭니다”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -819,7 +848,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">사물 애니메이션 · 10초</p>
-          <p class="refcard-title">립밤 — “한 번 바르면 저녁까지 갑니다”</p>
+          <p class="refcard-title">립밤 “한 번 바르면 저녁까지 갑니다”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d3">
@@ -829,7 +858,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">사물 애니메이션 · 10초</p>
-          <p class="refcard-title">고체치약 — “착한 성분으로, 입냄새와 이별하세요”</p>
+          <p class="refcard-title">고체치약 “착한 성분으로, 입냄새와 이별하세요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d4">
@@ -839,7 +868,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">사물 애니메이션 · 10초</p>
-          <p class="refcard-title">섬유유연제 — “사흘이 지나도 향이 그대로예요”</p>
+          <p class="refcard-title">섬유유연제 “사흘이 지나도 향이 그대로예요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
       </div>
@@ -854,7 +883,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">동물 캐릭터 · 10초</p>
-          <p class="refcard-title">강아지 — “한 번 맛보면, 이 맛은 못 참아요”</p>
+          <p class="refcard-title">강아지 “한 번 맛보면, 이 맛은 못 참아요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d1">
@@ -864,7 +893,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">동물 캐릭터 · 10초</p>
-          <p class="refcard-title">고양이 — “저희는 원래 아무거나 안 먹거든요”</p>
+          <p class="refcard-title">고양이 “저희는 원래 아무거나 안 먹거든요”</p>
           <p class="refcard-badge">가상 브랜드 콘셉트</p>
         </article>
         <article class="refcard reveal reveal-d2">
@@ -874,7 +903,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">ASMR 먹방 · 15초</p>
-          <p class="refcard-title">양념치킨 — “이거 이번에 새로 나온 건데 진짜 맛있대요”</p>
+          <p class="refcard-title">양념치킨 “이거 이번에 새로 나온 건데 진짜 맛있대요”</p>
         </article>
         <article class="refcard reveal reveal-d3">
           <div class="refcard-media">
@@ -883,7 +912,7 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">ASMR 먹방 · 15초</p>
-          <p class="refcard-title">마라탕 — “진짜 매운데, 계속 당기는 맛이에요”</p>
+          <p class="refcard-title">마라탕 “진짜 매운데, 계속 당기는 맛이에요”</p>
         </article>
         <article class="refcard reveal reveal-d4">
           <div class="refcard-media">
@@ -892,11 +921,11 @@
             <button class="refcard-sound" type="button" aria-label="소리 켜기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z" fill="currentColor"/><g class="s-off" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M16 9.6l4.4 4.8"/><path d="M20.4 9.6L16 14.4"/></g><g class="s-on" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M15.8 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M18.4 7.2a7.6 7.6 0 0 1 0 9.6"/></g></svg></button>
           </div>
           <p class="refcard-cat">ASMR 먹방 · 15초</p>
-          <p class="refcard-title">생크림 케이크 — “한 조각으로는 안 되겠는데요”</p>
+          <p class="refcard-title">생크림 케이크 “한 조각으로는 안 되겠는데요”</p>
         </article>
       </div>
 
-      <p class="ref-legal">위 결과물은 실제 고객 작업이 아니라 자사가 직접 만든 샘플입니다. 실제 고객사 작업물이 아닙니다.</p>
+      <p class="ref-legal">위 결과물은 자사가 직접 만든 샘플이며, 실제 고객사 작업물이 아닙니다.</p>
     </div>
   </section>
 
@@ -940,7 +969,7 @@
     </div>
     <div class="foot-bottom">
       <p class="foot-price">프로젝트 180만 원부터 · 채널 운영 월 200만 원부터 · 단품 8만 원부터 · 프로젝트 규모에 따라 견적이 달라집니다 · 무료 상담 후 안내</p>
-      <p class="mb-0">위 결과물은 실제 고객 작업이 아니라 자사가 직접 만든 샘플입니다. 실제 의뢰물은 고객 동의 없이 공개하지 않습니다.</p>
+      <p class="mb-0">위 결과물은 자사가 직접 만든 샘플입니다. 실제 의뢰물은 고객 동의 없이 공개하지 않습니다.</p>
     </div>
   </div>
 </footer>

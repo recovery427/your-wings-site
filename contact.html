@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>문의 — Forest Wings</title>
+<title>문의 · Forest Wings</title>
 <meta name="description" content="정리되지 않은 아이디어도 괜찮습니다. 지금 고민과 원하는 결과만 알려주세요. 상담은 무료입니다.">
 <link rel="canonical" href="contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="포레스트윙스">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="무료 상담 요청 — 포레스트윙스">
+<meta property="og:title" content="무료 상담 요청 · 포레스트윙스">
 <meta property="og:description" content="정리되지 않은 아이디어도 괜찮습니다. 이름과 연락받을 곳만 남겨 주시면 저희가 먼저 여쭙겠습니다.">
 <meta property="og:image" content="assets/ref/img/odok-hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
 .form-status p + p { margin-top: 8px; }
 .form-status li + li { margin-top: 4px; }
 .form-status a { color: inherit; text-underline-offset: 3px; }
-.consent { border: 1px solid var(--line-strong); background: #fff; border-radius: var(--radius-sm); padding: 16px 18px; }
+.consent { border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-sm); padding: 16px 18px; }
 .consent:has(input[aria-invalid="true"]) { border-color: var(--warm); background: var(--warm-soft); }
 .steps { list-style: none; margin: 0; padding: 0; }
 .gcap { margin-top: 8px; font-size: .8125rem; line-height: 1.5; color: var(--muted); }
@@ -62,7 +62,7 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
 .form-aside-play {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2;
   display: none; padding: 12px 20px; border: 0; border-radius: 999px;
-  background: rgba(14, 17, 22, .82); color: #fff; font: inherit; font-weight: 700; cursor: pointer;
+  background: rgba(10, 11, 12, .78); color: #fff; font: inherit; font-weight: 600; cursor: pointer;
 }
 .form-aside-media.is-paused .form-aside-play { display: block; }
 
@@ -126,7 +126,8 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
 @media (max-width: 1000px) {
   .nav-toggle { display: none; }
   .nav { display: flex; position: static; inset: auto; flex-direction: row; flex-wrap: wrap;
-         gap: 8px 18px; border-bottom: 0; padding: 8px 0 0; }
+         gap: 8px 18px; border-bottom: 0; padding: 8px 0 0;
+         background: none; border-radius: 0; box-shadow: none; animation: none; }
   .nav a { padding: 0; border-bottom: 0; }
   .site-header .wrap { flex-wrap: wrap; }
 }
@@ -192,21 +193,21 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
                alt="가상 브랜드 오독의 닭가슴살 큐브 간식을 가까이서 찍은 컷"
                width="1200" height="1604" fetchpriority="high" decoding="async">
         </div>
-        <figcaption class="xsmall muted">문의 한 통에서 이런 컷까지 갑니다 — 가상 브랜드 &lsquo;오독&rsquo; 제품 컷 · 실제 고객사 작업물이 아닙니다.</figcaption>
+        <figcaption class="xsmall muted">가상 브랜드 &lsquo;오독&rsquo; 제품 컷 · 실제 고객사 작업물이 아닙니다.</figcaption>
       </figure>
     </div>
   </section>
 
   <figure class="bleed bleed--wide">
     <img src="assets/ref/img/nuam-hero.jpg" alt="가상 브랜드 NUAM 의 스킨케어 라인 브랜드 컷" width="1200" height="671" decoding="async">
-    <figcaption>상담이 끝나면 결국 이런 것이 남습니다 — 가상 브랜드 NUAM 브랜드 컷 · 실제 고객사 작업물이 아닙니다.</figcaption>
+    <figcaption>가상 브랜드 NUAM 브랜드 컷 · 실제 고객사 작업물이 아닙니다.</figcaption>
   </figure>
 
   <section class="section section--soft" id="form">
     <div class="wrap">
       <p class="eyebrow reveal">여기서 시작합니다</p>
       <h2 class="h2--peak reveal">무료 상담 요청</h2>
-      <p class="lead reveal">아는 내용까지만 적어주세요. 남은 부분은 상담에서 함께 확인합니다. 꼭 필요한 것은 이름과 연락받을 곳, 그리고 개인정보 수집 동의 — 이 셋뿐입니다.</p>
+      <p class="lead reveal">아는 내용까지만 적어주세요. 남은 부분은 상담에서 함께 확인합니다. 꼭 필요한 것은 이름, 연락받을 곳, 개인정보 수집 동의뿐입니다.</p>
 
       <div class="form-layout">
       <div>
@@ -259,7 +260,7 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
         </fieldset>
 
         <fieldset class="fset">
-          <legend>더 알려주시면 좋은 것 <span class="small muted">— 전부 선택입니다</span></legend>
+          <legend>더 알려주시면 좋은 것 <span class="small muted">(전부 선택입니다)</span></legend>
 
           <div class="field">
             <label for="stage">현재 상황</label>
@@ -334,7 +335,7 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
           </video>
           <button class="form-aside-play" type="button" aria-controls="aside-video">영상 재생</button>
         </figure>
-        <p class="gcap">보내주시면 이런 것을 받으십니다 — 가상 브랜드 NUAM 세로 광고. 기획·연출·편집까지 포레스트윙스가 직접 만들었습니다. 실제 고객사 작업물이 아닙니다.</p>
+        <p class="gcap">보내주시면 이런 결과물을 받으십니다. 가상 브랜드 NUAM 세로 광고이고, 기획·연출·편집까지 포레스트윙스가 직접 만들었습니다. 실제 고객사 작업물이 아닙니다.</p>
         <ul class="facts">
           <li><span>첫 결과물</span><b>3일</b></li>
           <li><span>시안</span><b>3개</b></li>
@@ -348,8 +349,8 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
   </section>
 
   <figure class="bleed bleed--cine reveal">
-    <img src="assets/ref/img/odok-hero.jpg" alt="가상 브랜드 오독의 수제간식 제품컷 — 도마 위 큐브 간식과 크래프트 파우치" width="1600" height="904" loading="lazy" decoding="async">
-    <figcaption>문의 한 통에서 시작해 여기까지 갑니다 — 가상 브랜드 ‘오독’ · 실제 고객사 작업물이 아닙니다.</figcaption>
+    <img src="assets/ref/img/odok-hero.jpg" alt="가상 브랜드 오독의 수제간식 제품컷. 도마 위 큐브 간식과 크래프트 파우치" width="1600" height="904" loading="lazy" decoding="async">
+    <figcaption>가상 브랜드 ‘오독’ 제품컷 · 실제 고객사 작업물이 아닙니다.</figcaption>
   </figure>
 
   <section class="section">
@@ -432,8 +433,8 @@ main .hero-body                { font-size: clamp(1.0625rem, 1.5vw, 1.2rem); }
 
   <section class="section">
     <div class="wrap">
-      <h2 class="reveal">문의는 대화가 아니라 결과물로 끝납니다</h2>
-      <p class="lead reveal">아래는 포레스트윙스 가 가상 브랜드를 직접 세우고 만든 작업물입니다. 문의를 보내주시면 이 정도 형태의 결과물을 받으시게 됩니다.</p>
+      <h2 class="reveal">상담 뒤에 받으실 결과물은 이런 형태입니다</h2>
+      <p class="lead reveal">아래는 포레스트윙스가 가상 브랜드를 직접 세우고 만든 작업물입니다.</p>
 
       <h3 class="mt-32 reveal">로고</h3>
       <div class="grid grid--4 m-strip">
