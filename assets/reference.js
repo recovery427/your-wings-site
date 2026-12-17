@@ -137,12 +137,15 @@
     v.addEventListener('playing', function () { unblock(v); });
     v.addEventListener('pause', function () {
 
-      if (!v.ended && v.dataset.want === '1') block(v);
+      if (!v.ended && v.dataset.want === '1' && v.dataset.userPaused !== '1') block(v);
     });
     v.addEventListener('error', function () { block(v); });
   }
 
   function start(v, force) {
+
+    if (v.dataset.userPaused === '1' && !force) return;
+    if (force) v.dataset.userPaused = '0';
     if (!canPlayMp4 && !force) { block(v); return; }
     if (v.dataset.src && !v.src) v.src = v.dataset.src;
     v.dataset.want = '1';
@@ -169,7 +172,7 @@
         startReel(true);
       });
       reel.addEventListener('playing', function () { unblockReel(); });
-      reel.addEventListener('pause', function () { if (!reel.ended) blockReel(); });
+      reel.addEventListener('pause', function () { if (!reel.ended && reel.dataset.userPaused !== '1') blockReel(); });
       reel.addEventListener('error', blockReel);
     }
   }
@@ -183,7 +186,7 @@
     if (reel) {
       var rr = reelBox();
       if (rr && nearViewport(rr, 0)) {
-        if (reel.paused) startReel();
+        if (reel.paused && reel.dataset.userPaused !== '1') startReel();
       } else if (!reel.paused) {
         reel.pause();
       }
@@ -240,7 +243,7 @@
 
   setTimeout(function () {
     if (reel && reel.paused) blockReel();
-    vids.forEach(function (v) { if (v.dataset.want === '1' && v.paused) block(v); });
+    vids.forEach(function (v) { if (v.dataset.want === '1' && v.paused && v.dataset.userPaused !== '1') block(v); });
   }, 2000);
 
   slice(doc.querySelectorAll('.refcard-sound')).forEach(function (btn) {
