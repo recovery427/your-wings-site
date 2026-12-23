@@ -585,7 +585,7 @@ p { margin: 0 0 14px; }
 }
 .ph--done a { color: inherit; }
 
-.brandcard h4 { margin: 0 0 8px; font-size: 1.0625rem; font-weight: 800; letter-spacing: .04em; }
+.brandcard h3, .brandcard h4 { margin: 0 0 8px; font-size: 1.0625rem; font-weight: 800; letter-spacing: .04em; }
 .brandcard-cat {
   margin: 0 0 6px;
   font-size: .75rem;
