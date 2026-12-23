@@ -1,3 +1,5 @@
+var SELF = document.currentScript.src;
+
 (function () {
   var btn = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
@@ -115,13 +117,14 @@
   if (document.body.classList.contains('no-stickycta')) return;
 
   var MAIL = 'recovery427@gmail.com';
+  var CONTACT = new URL('../contact.html#form', SELF).href;   // 자료실처럼 한 칸 안쪽 페이지에서도 맞는 주소
   var onContact = /contact\.html$/.test(location.pathname) ||
                   !!document.querySelector('form.form');
 
   var bar = document.createElement('div');
   bar.className = 'stickycta';
   bar.innerHTML =
-    '<a class="btn btn--primary" href="' + (onContact ? '#form' : 'contact.html') + '">' +
+    '<a class="btn btn--primary" href="' + (onContact ? '#form' : CONTACT) + '">' +
       (onContact ? '문의 남기기' : '무료로 상담 요청하기') + '</a>' +
     '<a class="stickycta-alt" href="mailto:' + MAIL + '" aria-label="이메일로 문의하기">메일</a>';
   document.body.appendChild(bar);
