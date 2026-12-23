@@ -5,7 +5,7 @@
   d.guides = d.guides || [];
 
   var q = new URLSearchParams(location.search);
-  var tag = (q.get('v') || q.get('utm_source') || '').replace(/[^\w가-힣.-]/g, '').slice(0, 40);
+  var tag = (q.get('v') || q.get('utm_campaign') || q.get('utm_source') || '').replace(/[^\w가-힣.-]/g, '').slice(0, 40);
   var ref = '';
   try { if (document.referrer) ref = new URL(document.referrer).hostname; } catch (e) {}
   if (ref === location.hostname) ref = '';
